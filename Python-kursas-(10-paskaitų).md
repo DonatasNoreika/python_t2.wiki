@@ -80,3 +80,5 @@
 [Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
 * [Web Scraping pavyzdžiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+* [Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
+
