@@ -66,7 +66,7 @@
 * [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
 * [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
-+ (jei spėsim):
+Plius (jei spėsim):
 * [Requests](https://github.com/robotautas/kursas/wiki/Requests)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
