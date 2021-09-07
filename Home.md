@@ -3,9 +3,9 @@
 **1 paskaita**
 * [Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
 * [Kintamieji, if sąlyga](https://github.com/DonatasNoreika/python1lygis/wiki/Kintamieji,-if-s%C4%85lyga)
+* [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
 
 **2 paskaita**
-* [Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/wiki/Masyvai,-ciklai)
 * [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
 
 **3 paskaita**
