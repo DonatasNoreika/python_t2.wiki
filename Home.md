@@ -1,4 +1,4 @@
-Python kursas (10 paskaitų)
+# Python kursas (10 paskaitų)
 
 **1 paskaita**
 * [Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
