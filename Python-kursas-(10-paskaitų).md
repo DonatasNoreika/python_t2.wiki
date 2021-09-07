@@ -44,19 +44,16 @@
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
 **8 paskaita**
-* [Requests](https://github.com/robotautas/kursas/wiki/Requests)
-[Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
-[Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
-* [JSON](https://github.com/robotautas/kursas/wiki/JSON)
-[Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
-[Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
-* [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
-[Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
-[Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
-* [BS](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
-[Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
-[Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
-* [Web Scraping pavyzdžiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+**Mašininis mokymąsis**
+* [Tiesinės regresijos modelis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
+* [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression__uzduotis.ipynb)
+* [Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression_atsakymas.ipynb)
+* [Modeliai - klasifikatoriai](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/logistical_regression.ipynb)
+* [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/klasifikatoriai_uzduotis.ipynb)
+* [Atsakymas](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/klasifikatoriai_atsakymas.ipynb)
+* [Modeliai praktikoje](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/modelio_naudojimas.ipynb)
+* [Užduotis](https://github.com/robotautas/kursas/wiki/ML-Praktikoje-U%C5%BEduotis)
+* [Atsakymas (kodas su komentarais)](https://github.com/robotautas/kursas/tree/master/Machine%20Learning/ML_flask)
 
 
 **9 paskaita**
@@ -70,3 +67,17 @@
 * [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
 * [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
+
+* [Requests](https://github.com/robotautas/kursas/wiki/Requests)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
+* [JSON](https://github.com/robotautas/kursas/wiki/JSON)
+[Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
+* [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
+[Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
+* [BS](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-U%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Beautiful-Soup-Atsakymai)
+* [Web Scraping pavyzdžiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
