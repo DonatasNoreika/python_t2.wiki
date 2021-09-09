@@ -7,9 +7,11 @@
 
 **2 paskaita**
 * [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
+* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+* [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
+* [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
 
 **3 paskaita**
-* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
 * [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
 
 **4 paskaita**
@@ -18,8 +20,7 @@
 * [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 
 **5 paskaita**
-* [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
-* [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
+
 
 **6 paskaita**
 * [NumPy arrays](https://github.com/robotautas/kursas/blob/master/NumPy/numpy.ipynb) 
