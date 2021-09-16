@@ -14,12 +14,12 @@
 * [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
 * [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
 * [Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
-* [Virtualios aplinkos](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
 
 **4 paskaita**
-* [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 * [Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
 * [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
+* [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
+* [Virtualios aplinkos](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
 
 **5 paskaita**
 * [NumPy arrays](https://github.com/robotautas/kursas/blob/master/NumPy/numpy.ipynb) 
