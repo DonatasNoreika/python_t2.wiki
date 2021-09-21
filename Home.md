@@ -39,19 +39,10 @@
 * [Pandas III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_3.ipynb)
 [Užduotys III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys3.ipynb)
 [Atsakymai III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai3.ipynb)
-
-
-**7 paskaita**
 * [Duomenų analizė, vizualizacija (matplotlib)](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 * [Seaborn](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)
 [Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
 [Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
-* [RegEx sintaksė](https://github.com/robotautas/kursas/wiki/Regex-I)
-[Užduotys](https://github.com/robotautas/kursas/wiki/Regex-I-u%C5%BEduotys)
-[Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-I-atsakymai)
-* [RegEx Python'e](https://github.com/robotautas/kursas/wiki/Regex-II)
-[Užduotys](https://github.com/robotautas/kursas/wiki/Regex-II-u%C5%BEduotys)
-[Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
 **8 paskaita**
 **Mašininis mokymasis**
@@ -64,6 +55,14 @@
 * [Modeliai praktikoje](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/modelio_naudojimas.ipynb)
 [Užduotis](https://github.com/robotautas/kursas/wiki/ML-Praktikoje-U%C5%BEduotis)
 [Atsakymas (kodas su komentarais)](https://github.com/robotautas/kursas/tree/master/Machine%20Learning/ML_flask)
+
+**7 paskaita**
+* [RegEx sintaksė](https://github.com/robotautas/kursas/wiki/Regex-I)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Regex-I-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-I-atsakymai)
+* [RegEx Python'e](https://github.com/robotautas/kursas/wiki/Regex-II)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Regex-II-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
 **9 paskaita**
 * [Requests](https://github.com/robotautas/kursas/wiki/Requests)
