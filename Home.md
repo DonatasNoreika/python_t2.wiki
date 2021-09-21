@@ -31,11 +31,11 @@
 * [Pandas I](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas%201.ipynb)
 [Užduotys I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_uzduotys1.ipynb)
 [Atsakymai I](https://github.com/robotautas/kursas/blob/master/Pandas/pandas_atsakymai1.ipynb)
-
-**6 paskaita**
 * [Pandas II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_2.ipynb)
 [Užduotys II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys2.ipynb)
 [Atsakymai II](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai_2.ipynb)
+
+**6 paskaita**
 * [Pandas III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_3.ipynb)
 [Užduotys III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_uzduotys3.ipynb)
 [Atsakymai III](https://github.com/robotautas/kursas/blob/master/Pandas/Pandas_atsakymai3.ipynb)
