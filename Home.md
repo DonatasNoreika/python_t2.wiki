@@ -43,7 +43,7 @@
 [Užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
 [Atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
 
-**8 paskaita**
+**7 paskaita**
 **Mašininis mokymasis**
 * [Tiesinės regresijos modelis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
 [Užduotis](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression__uzduotis.ipynb)
@@ -55,7 +55,7 @@
 [Užduotis](https://github.com/robotautas/kursas/wiki/ML-Praktikoje-U%C5%BEduotis)
 [Atsakymas (kodas su komentarais)](https://github.com/robotautas/kursas/tree/master/Machine%20Learning/ML_flask)
 
-**7 paskaita**
+**8 paskaita**
 * [RegEx sintaksė](https://github.com/robotautas/kursas/wiki/Regex-I)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Regex-I-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-I-atsakymai)
