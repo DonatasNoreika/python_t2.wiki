@@ -84,8 +84,5 @@
 * [El. pašto siuntimas](https://github.com/robotautas/kursas/wiki/Email)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
-* API server?
+* [Flask: REST API kūrimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
 * ....
-
-* [Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
-
