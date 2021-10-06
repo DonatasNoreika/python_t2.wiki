@@ -79,13 +79,14 @@
 * [Web Scraping pavyzdžiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 **10 paskaita**
-* [PEP8](https://github.com/DonatasNoreika/Python-pamokos/blob/master/pep8.ipynb)
-* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 * [Darbas su nuotraukomis](https://github.com/robotautas/kursas/wiki/Pillow)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Pillow-atsakymai)
 * [El. pašto siuntimas](https://github.com/robotautas/kursas/wiki/Email)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
+
++:
+* [PEP8](https://github.com/DonatasNoreika/Python-pamokos/blob/master/pep8.ipynb)
+* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 * [Flask: REST API kūrimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
-* ....
