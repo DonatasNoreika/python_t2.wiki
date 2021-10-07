@@ -87,7 +87,7 @@
 * [El. pašto siuntimas](https://github.com/robotautas/kursas/wiki/Email)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
-[Papildomos užduotys](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys)
+* [Papildomos užduotys](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys)
 
 +:
 * [PEP8](https://github.com/DonatasNoreika/Python-pamokos/blob/master/pep8.ipynb)
