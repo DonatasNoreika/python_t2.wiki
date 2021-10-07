@@ -82,6 +82,8 @@
 * [Darbas su nuotraukomis](https://github.com/robotautas/kursas/wiki/Pillow)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Pillow-atsakymai)
+* [Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
+* [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
 * [El. pašto siuntimas](https://github.com/robotautas/kursas/wiki/Email)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
