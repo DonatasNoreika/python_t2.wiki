@@ -88,8 +88,3 @@
 [Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
 * [Papildomos užduotys](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys)
-
-+:
-* [PEP8](https://github.com/DonatasNoreika/Python-pamokos/blob/master/pep8.ipynb)
-* [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
-* [Flask: REST API kūrimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
